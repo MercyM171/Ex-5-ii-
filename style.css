@@ -1,0 +1,112 @@
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(to right, #43cea2, #185a9d);
+  color: #333;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  padding: 15px 0;
+  font-size: 1.5rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.bmi-section {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  padding: 40px;
+}
+
+.bmi-form, .bmi-result {
+  background: white;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.2);
+  width: 320px;
+  transition: transform 0.3s;
+}
+
+.bmi-form:hover, .bmi-result:hover {
+  transform: translateY(-5px);
+}
+
+.bmi-form h2, .bmi-result h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #185a9d;
+}
+
+label {
+  display: block;
+  margin: 10px 0 5px;
+  font-weight: 500;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+  font-size: 15px;
+  transition: border-color 0.3s;
+}
+
+input:focus {
+  border-color: #43cea2;
+  outline: none;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: #185a9d;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #43cea2;
+}
+
+.bmi-result {
+  text-align: center;
+}
+
+#bmiValue {
+  font-size: 3rem;
+  color: #185a9d;
+  margin: 10px 0;
+}
+
+#bmiStatus {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #555;
+}
+
+footer {
+  text-align: center;
+  color: white;
+  padding: 10px;
+  font-size: 0.9rem;
+  background: rgba(0, 0, 0, 0.1);
+}
